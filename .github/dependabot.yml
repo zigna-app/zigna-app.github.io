@@ -5,8 +5,8 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
-      day: "thursday"
-      time: "09:00"
+      day: "friday"
+      time: "19:19"
       timezone: "America/Santiago"
     open-pull-requests-limit: 10
     groups:
@@ -22,8 +22,8 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
-      day: "thursday"
-      time: "09:00"
+      day: "friday"
+      time: "19:19"
       timezone: "America/Santiago"
     open-pull-requests-limit: 5
     groups:
