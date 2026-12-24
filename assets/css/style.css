@@ -686,6 +686,23 @@ a:hover {
     letter-spacing: 0.2px;
 }
 
+.pricing-micro-proof {
+    font-size: 0.9rem;
+    color: var(--highlight);
+    font-weight: 500;
+    margin: -10px 0 20px;
+    line-height: 1.4;
+}
+
+.pricing-simulation-note {
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--text-dim);
+    max-width: 720px;
+    margin: 24px auto 0;
+    line-height: 1.5;
+}
+
 .pricing-card {
     background: var(--glass);
     border: 1px solid var(--glass-border);
@@ -1369,6 +1386,14 @@ body.light-mode .badge-guaranteed {
 
 body.light-mode .annual-billed-hint {
     color: #059669;
+}
+
+body.light-mode .pricing-micro-proof {
+    color: #0284c7;
+}
+
+body.light-mode .pricing-simulation-note {
+    color: #64748b;
 }
 
 body.light-mode #contact {
@@ -2278,16 +2303,7 @@ body.light-mode .wa-qr-label {
 
 @media (max-width: 768px) {
     .back-to-top {
-        bottom: 90px !important;
-        right: 22px !important;
-        width: 42px;
-        height: 42px;
-        line-height: 42px;
-    }
-
-    .back-to-top i {
-        font-size: 18px;
-        line-height: 42px;
+        display: none !important;
     }
 
     .whatsapp-floating-widget {

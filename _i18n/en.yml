@@ -1,6 +1,6 @@
 # SEO
 seo:
-  home_title: "Trade with a Shield. Master Your Discipline."
+  home_title: "Portfolio-tested signals & alerts to trade with a shield."
 
 # General
 nav:
@@ -15,50 +15,50 @@ nav:
 
 # Hero Section
 hero:
-  title: "Trade with a Shield."
-  highlight: "Master Your Discipline."
-  subtitle: "Stop guessing. Start winning. From your first trade to your thousandth, Zigna provides the real-time intelligence you need to trade smarter—never harder."
-  get_started: "Get Started Free"
+  title: "Portfolio-tested signals & alerts"
+  highlight: "to trade with a shield."
+  subtitle: "Validate setups on simulated portfolio history, set shield alerts, and check your risk thermometer before committing capital."
+  get_started: "Start 3-Day Trial"
   sign_in: "Sign In"
   already_account: "Already have an account?"
-  alt_tutor: "AI Trading Tutor"
+  alt_tutor: "Zigna portfolio-tested signals and risk thermometer"
 
 # Features Section
 features:
-  title: "Why Choose Zigna.app?"
-  subtitle: "Your complete AI-powered trading education and monitoring platform"
-  discipline:
-    title: "🧠 Trade with the artificial discipline the human brain lacks."
-    text: "Stop being a victim of your own impulses and start executing with digital precision."
+  title: "Built Around Three Pillars"
+  subtitle: "Verifiable validation, positive risk friction, and daily habit continuity"
   signal:
-    title: "📡 Silence the Noise. See the Signal."
-    text: "Think like a Portfolio Manager. Zigna filters the chaos of retail data through a professional macro-lens, giving you the clarity to act when others panic."
-  execution:
-    title: "⚙️ Execution is Not a Gamble."
-    text: "Winning is a process; mastery is the result. Zigna re-wires your trading habits, turning inconsistent guesses into a repeatable, professional workflow."
+    title: "📊 Portfolio-Tested Signals"
+    text: "Review historical win rates, return windows, and simulated context for every setup—no hype or guaranteed-return claims."
   intelligence:
-    title: "📊 Real-Time Market Intelligence"
-    text: "Stay ahead with live market data, technical indicators, and AI-powered insights. Track multiple portfolios, set price alarms, and get instant notifications when opportunities arise."
+    title: "🌐 Multi-Asset Validation"
+    text: "Test stocks, crypto, forex, and commodities in one portfolio-aware workspace before risking real capital."
+  discipline:
+    title: "🛡️ Risk Shields & Zones"
+    text: "Check the Risk Thermometer before entering. Positive friction helps you size positions and avoid impulsive trades."
+  execution:
+    title: "🎯 Structured Trade Plans"
+    text: "Every setup pairs Entry, Stop-Loss, and Take-Profit zones so execution follows a repeatable plan."
   alerts:
-    title: "🔔 Smart Alerts & Notifications"
-    text: "Never miss a trading opportunity. Set custom price alerts, get notified of market-moving news, and receive AI-generated insights tailored to your portfolio."
+    title: "🔔 Instant Shield Alerts"
+    text: "Get notified when price reaches your key support, resistance, or risk threshold—never chase a move late."
   multiasset:
-    title: "👥 Multi-Asset Support"
-    text: "Trade stocks, cryptocurrencies, forex, commodities, and more—all from one unified platform. Your AI tutor adapts to each asset class with specialized knowledge."
+    title: "📲 Multi-Channel Discipline"
+    text: "Keep your check-ins, shield alerts, and portfolio context synchronized across Web, PWA, and WhatsApp."
 
 # How It Works
 how:
   title: "How Zigna Works"
-  subtitle: "Start your trading journey in three simple steps"
+  subtitle: "Build a disciplined trading routine in three simple steps"
   step1:
-    title: "Set Your Risk Rules"
-    text: "Configure your profile and risk boundaries. The AI calibrates its analysis to your personal rules."
+    title: "Review Tested Setups"
+    text: "Inspect portfolio-tested signals, historical context, and simulated risk metrics before committing capital."
   step2:
-    title: "Activate Your AI Shield"
-    text: "Link your assets and deploy Max. Your tutor monitors divergences, supports, and resistances 24/7."
+    title: "Set Shield Alerts"
+    text: "Define your Entry, Stop-Loss, and Risk Thermometer thresholds to stay protected at key levels."
   step3:
-    title: "Shield Your Capital"
-    text: "Execute with disciplined quantitative analysis, mitigating emotional bias and preserving your capital."
+    title: "Track & Refine"
+    text: "Review your check-in streak and decision consistency—rewarding discipline rather than order volume."
 
 # Pricing
 pricing:
@@ -68,7 +68,9 @@ pricing:
   billing_monthly: "Monthly"
   billing_annual: "Annually"
   billing_toggle_aria: "Toggle monthly or annual billing cycle"
-  guaranteed_gain_badge: "Guaranteed Gain: -20%"
+  guaranteed_gain_badge: "Save 20%"
+  pro_micro_proof: "5× more shield alerts & 10 active portfolios for daily validation"
+  simulation_note: "Signal win rates and performance windows shown across Zigna are based on simulated historical portfolio tracking for validation—never guaranteed returns."
   starter:
     name: "Starter Predictor"
     price: "$19"
@@ -108,10 +110,10 @@ pricing:
 
 # CTA
 cta:
-  title: "Ready to Transform Your Trading?"
-  text: "Join thousands of traders who are learning smarter and trading better with Zigna's AI-powered platform."
-  btn: "Start Your Free Trial"
-  note: "No credit card required • 30-day free trial • Cancel anytime"
+  title: "Start your 3-day trial with a shield"
+  text: "Build daily discipline with portfolio-tested signals, Risk Thermometer checks, and instant shield alerts across Web and WhatsApp."
+  btn: "Start 3-Day Trial"
+  note: "No credit card required • 3-day free trial • Cancel anytime"
 
 # Contact
 contact:
@@ -139,7 +141,7 @@ social:
 
 # Footer
 footer:
-  text: "Trade with a Shield. Master Your Discipline. Empowering traders with personalized AI guidance and real-time market intelligence."
+  text: "Portfolio-tested signals & alerts to trade with a shield. Empowering disciplined traders with simulated portfolio validation and real-time risk alerts."
   copyright: "All rights reserved."
   menu: "Menu"
   app: "App"
@@ -150,15 +152,15 @@ whatsapp:
   hero_badge: "Free"
   floating_tooltip: "Questions? Chat with Max on WhatsApp"
   status_online: "Max is online"
-  feature_title: "Your Financial AI Tutor on WhatsApp"
-  feature_subtitle: "24/7 omnichannel access with zero friction or app downloads"
-  feature_desc: "Get market analysis, chart pattern insights, and your morning brief directly on your favorite messaging app."
-  benefit_1_title: "Zero Friction"
-  benefit_1_desc: "Start chatting immediately without app downloads or long forms."
-  benefit_2_title: "Real-Time Intelligence"
-  benefit_2_desc: "Check quotes, technical indicators, and key support/resistance levels instantly."
-  benefit_3_title: "24/7 Personalized Tutoring"
-  benefit_3_desc: "Max and Aura guide your journey with professional, disciplined financial intelligence."
+  feature_title: "Daily Continuity on WhatsApp"
+  feature_subtitle: "Morning Brief, Afternoon Pulse, and shield alerts where you already chat"
+  feature_desc: "Stay consistent without living in charts: receive your Morning Brief, Afternoon Pulse, and primary-asset shield alerts straight in WhatsApp."
+  benefit_1_title: "Morning Brief & Afternoon Pulse"
+  benefit_1_desc: "Start and close the session with concise portfolio context and key support/resistance zones."
+  benefit_2_title: "Primary Asset Footer & Levels"
+  benefit_2_desc: "Every brief keeps your primary watchlist asset pinned with Entry, Stop-Loss, and risk thresholds."
+  benefit_3_title: "Synchronized Discipline"
+  benefit_3_desc: "Your WhatsApp alerts and Web Risk Thermometer stay in sync—no missed thresholds, no duplicate noise."
   scan_qr: "Scan for your free risk assessment"
   scan_qr_hint: "Point your smartphone camera"
   mobile_cta_title: "Free risk assessment instantly"

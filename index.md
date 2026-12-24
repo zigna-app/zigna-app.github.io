@@ -52,37 +52,37 @@ title: Home
                 <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
                     <div class="feature-card">
                         <div class="feature-icon">
-                            <i class="fa fa-crosshairs"></i>
-                        </div>
-                        <h3>{% t features.discipline.title %}</h3>
-                        <p>{% t features.discipline.text %}</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fa fa-signal"></i>
+                            <i class="fa fa-line-chart"></i>
                         </div>
                         <h3>{% t features.signal.title %}</h3>
                         <p>{% t features.signal.text %}</p>
                     </div>
                 </div>
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa fa-globe"></i>
+                        </div>
+                        <h3>{% t features.intelligence.title %}</h3>
+                        <p>{% t features.intelligence.text %}</p>
+                    </div>
+                </div>
                 <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
                     <div class="feature-card">
                         <div class="feature-icon">
-                            <i class="fa fa-cogs"></i>
+                            <i class="fa fa-shield"></i>
                         </div>
-                        <h3>{% t features.execution.title %}</h3>
-                        <p>{% t features.execution.text %}</p>
+                        <h3>{% t features.discipline.title %}</h3>
+                        <p>{% t features.discipline.text %}</p>
                     </div>
                 </div>
                 <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
                     <div class="feature-card">
                         <div class="feature-icon">
-                            <i class="fa fa-line-chart"></i>
+                            <i class="fa fa-sliders"></i>
                         </div>
-                        <h3>{% t features.intelligence.title %}</h3>
-                        <p>{% t features.intelligence.text %}</p>
+                        <h3>{% t features.execution.title %}</h3>
+                        <p>{% t features.execution.text %}</p>
                     </div>
                 </div>
                 <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
@@ -97,7 +97,7 @@ title: Home
                 <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
                     <div class="feature-card">
                         <div class="feature-icon">
-                            <i class="fa fa-users"></i>
+                            <i class="fa fa-whatsapp"></i>
                         </div>
                         <h3>{% t features.multiasset.title %}</h3>
                         <p>{% t features.multiasset.text %}</p>
@@ -330,6 +330,7 @@ title: Home
                                 <span class="price-period">{% t pricing.starter.period %}</span>
                             </div>
                             <div class="annual-billed-hint" data-annual-hint="{% t pricing.pro.annual_billed %}"></div>
+                            <p class="pricing-micro-proof">{% t pricing.pro_micro_proof %}</p>
                             <ul class="plan-features">
                                 <li><i class="fa fa-check"></i> 10 {% t pricing.features.portfolios %}</li>
                                 <li><i class="fa fa-check"></i> 50 {% t pricing.features.alarms %}</li>
@@ -365,6 +366,7 @@ title: Home
                     </div>
                 </div>
             </div>
+            <p class="pricing-simulation-note">{% t pricing.simulation_note %}</p>
         </div>
     </section><!-- End Pricing Section -->
     <!-- ======= CTA Section ======= -->

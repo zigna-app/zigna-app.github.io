@@ -1,6 +1,6 @@
 # SEO
 seo:
-  home_title: "Trading con protección. Disciplina en cada operación."
+  home_title: "Señales probadas en cartera y alertas para operar con escudo."
 
 # General
 nav:
@@ -15,50 +15,50 @@ nav:
 
 # Hero Section
 hero:
-  title: "Trading con protección."
-  highlight: "Disciplina en cada operación."
-  subtitle: "Basta de adivinanzas. Empieza a ganar. Desde tu primera operación hasta la milésima, Zigna te da la inteligencia en tiempo real para operar con estrategia."
-  get_started: "Comienza Gratis"
+  title: "Señales probadas en cartera y alertas"
+  highlight: "para operar con escudo."
+  subtitle: "Valida cada idea con historial simulado en cartera, activa alertas oportunas y revisa tu termómetro de riesgo antes de comprometer capital."
+  get_started: "Prueba de 3 Días"
   sign_in: "Iniciar Sesión"
   already_account: "¿Ya tienes cuenta?"
-  alt_tutor: "Tutor de Trading con IA"
+  alt_tutor: "Señales probadas en cartera y termómetro de riesgo de Zigna"
 
 # Features Section
 features:
-  title: "¿Por qué elegir Zigna.app?"
-  subtitle: "Tu plataforma completa de educación y monitoreo de trading impulsada por IA"
-  discipline:
-    title: "🧠 Opera con la disciplina que le falta al cerebro humano."
-    text: "Deja de ser víctima de tus propios impulsos y empieza a ejecutar con precisión digital."
+  title: "Tres Pilares para Operar con Escudo"
+  subtitle: "Validación verificable, fricción positiva de riesgo y continuidad diaria"
   signal:
-    title: "📡 Silencia el Ruido. Mira la Señal."
-    text: "Piensa como un Gestor de Portafolios. Zigna filtra el caos de los datos minoristas a través de una lente macro profesional, dándote la claridad para actuar cuando otros entran en pánico."
-  execution:
-    title: "⚙️ Operar no es un Juego de Azar."
-    text: "Ganar es un proceso; la maestría es el resultado. Zigna reprograma tus hábitos, transformando dudas constantes en un flujo de trabajo profesional y repetible."
+    title: "📊 Señales Probadas en Cartera"
+    text: "Consulta tasas de acierto históricas, ventanas de retorno y contexto simulado en cada setup, sin promesas de ganancia."
   intelligence:
-    title: "📊 Inteligencia de Mercado en Tiempo Real"
-    text: "Mantente a la vanguardia con datos de mercado en vivo, indicadores técnicos e información impulsada por IA. Rastrea múltiples portafolios, establece alarmas de precios y recibe notificaciones instantáneas cuando surjan oportunidades."
+    title: "🌐 Validación Multiactivo"
+    text: "Evalúa acciones, criptomonedas, forex y materias primas en un mismo espacio antes de arriesgar capital real."
+  discipline:
+    title: "🛡️ Escudos y Zonas de Riesgo"
+    text: "Revisa el Termómetro de Riesgo antes de entrar. La fricción positiva te ayuda a dimensionar posiciones y evitar impulsos."
+  execution:
+    title: "🎯 Planes Estructurados"
+    text: "Cada setup combina Entrada, Stop-Loss y Take-Profit para ejecutar bajo un plan claro y repetible."
   alerts:
-    title: "🔔 Alertas y Notificaciones Inteligentes"
-    text: "Nunca pierdas una oportunidad de trading. Establece alertas de precios personalizadas, recibe notificaciones de noticias que mueven el mercado y obtén información generada por IA adaptada a tu portafolio."
+    title: "🔔 Alertas Instantáneas con Escudo"
+    text: "Recibe avisos cuando el precio toca tu soporte, resistencia o umbral de riesgo, sin llegar tarde al movimiento."
   multiasset:
-    title: "👥 Soporte Multiactivo"
-    text: "Opera acciones, criptomonedas, forex, materias primas y más, todo desde una plataforma unificada. Tu tutor de IA se adapta a cada clase de activo con conocimiento especializado."
+    title: "📲 Disciplina Multicanal"
+    text: "Mantén tus check-ins, alertas de escudo y contexto de cartera sincronizados entre Web, PWA y WhatsApp."
 
 # How It Works
 how:
   title: "Cómo Funciona Zigna"
-  subtitle: "Comienza tu viaje en el trading en tres simples pasos"
+  subtitle: "Construye un hábito disciplinado en tres pasos"
   step1:
-    title: "Define tus Reglas de Riesgo"
-    text: "Configura tu perfil y límites de tolerancia al riesgo. La IA calibra su análisis según tus objetivos y reglas operativas."
+    title: "Revisa Setups Probados"
+    text: "Valida el contexto histórico en cartera y las métricas simuladas de riesgo antes de comprometer capital."
   step2:
-    title: "Activa tu Escudo IA"
-    text: "Vincula tus activos y activa a Max. Tu tutor monitorea divergencias, soportes y resistencias las 24 horas."
+    title: "Configura Alertas con Escudo"
+    text: "Define tus niveles de Entrada, Stop-Loss y umbrales del Termómetro de Riesgo para proteger tu operativa."
   step3:
-    title: "Blinda tu Capital"
-    text: "Opera con disciplina respaldado por análisis cuantitativo, reduciendo el sesgo emocional y protegiendo tu patrimonio."
+    title: "Registra y Refina"
+    text: "Haz seguimiento de tu racha y consistencia de decisiones, premiando la disciplina sobre el volumen de órdenes."
 
 # Pricing
 pricing:
@@ -68,7 +68,9 @@ pricing:
   billing_monthly: "Mensual"
   billing_annual: "Anual"
   billing_toggle_aria: "Cambiar ciclo de facturación mensual o anual"
-  guaranteed_gain_badge: "Ganancia garantizada: -20%"
+  guaranteed_gain_badge: "Ahorra 20%"
+  pro_micro_proof: "5× más alertas con escudo y 10 portafolios activos para validación diaria"
+  simulation_note: "Las tasas de acierto y ventanas de retorno mostradas en Zigna se basan en seguimiento histórico simulado en cartera para validación—nunca son retornos garantizados."
   starter:
     name: "Starter Predictor"
     price: "$19"
@@ -108,10 +110,10 @@ pricing:
 
 # CTA
 cta:
-  title: "¿Listo para Transformar tu Trading?"
-  text: "Únete a miles de traders que están aprendiendo de manera más inteligente y operando mejor con la plataforma de IA de Zigna."
-  btn: "Inicia tu Prueba Gratis"
-  note: "No se requiere tarjeta de crédito • Prueba gratuita de 30 días • Cancela en cualquier momento"
+  title: "Comienza tu prueba de 3 días con escudo"
+  text: "Construye disciplina diaria con señales probadas en cartera, revisiones en el Termómetro de Riesgo y alertas instantáneas en Web y WhatsApp."
+  btn: "Iniciar Prueba de 3 Días"
+  note: "Sin tarjeta de crédito • Prueba gratuita de 3 días • Cancela cuando quieras"
 
 # Contact
 contact:
@@ -139,7 +141,7 @@ social:
 
 # Footer
 footer:
-  text: "Trading con protección. Disciplina en cada operación. Empoderando a los traders con guía personalizada de IA e inteligencia de mercado en tiempo real."
+  text: "Señales probadas en cartera y alertas para operar con escudo. Impulsando la disciplina operativa con validación simulada y alertas de riesgo en tiempo real."
   copyright: "Todos los derechos reservados."
   menu: "Menú"
   app: "App"
@@ -150,15 +152,15 @@ whatsapp:
   hero_badge: "Gratis"
   floating_tooltip: "¿Dudas? Chatea con Max en WhatsApp"
   status_online: "Max está en línea"
-  feature_title: "Tu Tutor Financiero en WhatsApp"
-  feature_subtitle: "Acceso omnicanal 24/7 sin fricción ni instalaciones"
-  feature_desc: "Recibe análisis de mercado, señales de patrones chartistas y tu resumen matutino directamente en tu app de mensajería favorita."
-  benefit_1_title: "Cero Fricción"
-  benefit_1_desc: "Comienza a interactuar de inmediato sin descargas ni formularios largos."
-  benefit_2_title: "Inteligencia en Tiempo Real"
-  benefit_2_desc: "Consulta cotizaciones, indicadores y niveles clave de soporte/resistencia al instante."
-  benefit_3_title: "Tutoría Personalizada 24/7"
-  benefit_3_desc: "Max y Aura te acompañan en cada operación con análisis profesional y disciplinado."
+  feature_title: "Continuidad Diaria en WhatsApp"
+  feature_subtitle: "Morning Brief, Afternoon Pulse y alertas con escudo donde ya conversas"
+  feature_desc: "Mantén la constancia sin vivir pegado a los gráficos: recibe tu Morning Brief, Afternoon Pulse y alertas de tu activo principal directo en WhatsApp."
+  benefit_1_title: "Morning Brief y Afternoon Pulse"
+  benefit_1_desc: "Abre y cierra la sesión con contexto conciso de cartera y niveles clave de soporte y resistencia."
+  benefit_2_title: "Resumen de Activo Principal"
+  benefit_2_desc: "Cada reporte mantiene fijado tu activo principal con zonas de Entrada, Stop-Loss y umbrales de riesgo."
+  benefit_3_title: "Disciplina Sincronizada"
+  benefit_3_desc: "Tus alertas en WhatsApp y el Termómetro de Riesgo en Web permanecen sincronizados—sin ruido innecesario."
   scan_qr: "Escanea para tu primera evaluación de riesgo gratuita"
   scan_qr_hint: "Apunta la cámara de tu smartphone"
   mobile_cta_title: "Evaluación de riesgo gratuita al instante"
