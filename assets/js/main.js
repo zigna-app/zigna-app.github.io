@@ -279,10 +279,8 @@
 
 })(jQuery);
 
-// Netflify forms: https://gist.github.com/juanbrujo/c97afee62975bddc0ab9e4428a39f474
+// Google Forms submission (no server-side backend on GitHub Pages)
 function sendFormData() {
-    window.recaptchaWidgetId = null;
-
     let clientIp = 'Pending';
     fetch('https://api64.ipify.org?format=json')
       .then(res => {
@@ -290,7 +288,7 @@ function sendFormData() {
         throw new Error('api64 failed');
       })
       .then(data => { clientIp = data.ip; })
-      .catch(err => {
+      .catch(() => {
         fetch('https://api.ipify.org?format=json')
           .then(res => res.json())
           .then(data => { clientIp = data.ip; })
@@ -301,14 +299,6 @@ function sendFormData() {
         var button = $('button[type=submit]', form);
         button.prop('disabled', false);
         $('.fa-inactive', form).removeClass('fa-active');
-
-        if (typeof grecaptcha !== 'undefined' && window.recaptchaWidgetId !== null) {
-            try {
-                grecaptcha.reset(window.recaptchaWidgetId);
-            } catch (e) {
-                console.error("reCAPTCHA reset error", e);
-            }
-        }
     }
 
     function postForm(form) {
@@ -356,67 +346,37 @@ function sendFormData() {
             <p><b>UA</b>: ${navigator.userAgent}</p>
         `;
 
+        var formData = new URLSearchParams({
+            "entry.1155430950": email,
+            "entry.545860963": name,
+            "entry.1997542075": message
+        });
+
         $('.fa-inactive', form).addClass('fa-active');
         $('button[type=submit]', form).prop('disabled', true);
+        $('.error-message', form).hide();
 
-        $.ajax({
-            url: URL,
-            data: {
-                "entry.1155430950": email,
-                "entry.545860963": name,
-                "entry.1997542075": message
-            },
-            type: "POST",
-            dataType: "xml",
-            statusCode: {
-                0: function () {
-                    $("#contact .form").html('<p class="nea-form-sent">' + thanks + '</p>');
-                },
-                200: function () {
-                    $("#contact .form").html('<p class="nea-form-sent">' + thanks + '</p>');
-                }
-            },
-            error: function () {
-                // Google Forms returns a CORS error even on success. We treat it as a success.
-                $("#contact .form").html('<p class="nea-form-sent">' + thanks + '</p>');
-            }
-        });
+        // Google Forms does not return CORS headers for cross-origin POSTs,
+        // so mode: 'no-cors' yields an opaque response whose HTTP status cannot
+        // be verified by the browser. We only surface an error on network failure.
+        fetch(URL, {
+            method: "POST",
+            mode: "no-cors",
+            body: formData
+        })
+            .then(function () {
+                $("#contact .form").empty().append($('<p>', { class: 'nea-form-sent', text: thanks }));
+            })
+            .catch(function () {
+                restoreButtonState(form);
+                $('.error-message', form).text(window.I18N.formError).show();
+            });
     }
 
-    $('.php-email-form').on('submit', function (e) {
+    $('.contact-form').on('submit', function (e) {
         e.preventDefault();
-        var form = this;
-        var $form = $(form);
-        var sitekey = $form.data('recaptcha-sitekey');
-
-        if (sitekey && typeof grecaptcha !== 'undefined') {
-            grecaptcha.ready(function () {
-                try {
-                    if (window.recaptchaWidgetId === null) {
-                        window.recaptchaWidgetId = grecaptcha.render('recaptcha-container', {
-                            'sitekey': sitekey,
-                            'size': 'invisible',
-                            'callback': function (token) {
-                                $('#g-recaptcha-response', form).val(token);
-                                postForm(form);
-                            },
-                            'error-callback': function () {
-                                restoreButtonState(form);
-                                alert('reCAPTCHA verification failed.');
-                            }
-                        });
-                    }
-                    grecaptcha.execute(window.recaptchaWidgetId);
-                } catch (error) {
-                    console.error('reCAPTCHA error', error);
-                    postForm(form);
-                }
-            });
-        } else {
-            postForm(form);
-        }
+        postForm(this);
     });
-
 }
 sendFormData();
 
@@ -428,3 +388,72 @@ function ValidateEmail(email) {
 
     return false;
 }
+
+// WhatsApp Entry Choice Modal (Hero & Floating CTA only)
+(function initWhatsAppChoiceModal() {
+    let lastTrigger = null;
+
+    function getModal() {
+        return document.getElementById('waChoiceModal');
+    }
+
+    function openModal(trigger) {
+        const modal = getModal();
+        if (!modal) return;
+        lastTrigger = trigger || null;
+        modal.hidden = false;
+        document.body.classList.add('wa-modal-open');
+        const primaryAction = modal.querySelector('.wa-choice-btn-primary');
+        if (primaryAction) {
+            primaryAction.focus();
+        }
+    }
+
+    function closeModal(restoreFocus) {
+        const modal = getModal();
+        if (!modal || modal.hidden) return;
+        modal.hidden = true;
+        document.body.classList.remove('wa-modal-open');
+        if (restoreFocus && lastTrigger && typeof lastTrigger.focus === 'function') {
+            lastTrigger.focus();
+        }
+    }
+
+    document.addEventListener('click', function (e) {
+        const trigger = e.target.closest('[data-wa-modal-trigger]');
+        if (trigger) {
+            e.preventDefault();
+            e.stopPropagation();
+            openModal(trigger);
+            return;
+        }
+
+        const closeEl = e.target.closest('[data-wa-modal-close]');
+        if (closeEl && closeEl.closest('#waChoiceModal')) {
+            const isLink = closeEl.tagName === 'A';
+            closeModal(!isLink);
+        }
+    });
+
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+            closeModal(true);
+            return;
+        }
+        if (e.key === 'Tab') {
+            const modal = getModal();
+            if (!modal || modal.hidden) return;
+            const focusable = modal.querySelectorAll('a[href], button:not([disabled])');
+            if (!focusable.length) return;
+            const first = focusable[0];
+            const last = focusable[focusable.length - 1];
+            if (e.shiftKey && document.activeElement === first) {
+                e.preventDefault();
+                last.focus();
+            } else if (!e.shiftKey && document.activeElement === last) {
+                e.preventDefault();
+                first.focus();
+            }
+        }
+    });
+})();

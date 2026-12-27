@@ -1,0 +1,31 @@
+<!-- ======= WhatsApp Entry Choice Modal ======= -->
+<div class="wa-choice-modal" id="waChoiceModal" role="dialog" aria-modal="true" aria-labelledby="waChoiceModalTitle" aria-describedby="waChoiceModalDesc" hidden>
+    <div class="wa-choice-backdrop" data-wa-modal-close></div>
+    <div class="wa-choice-dialog" role="document">
+        <button type="button" class="wa-choice-close" data-wa-modal-close aria-label="{% t whatsapp.modal.close %}">
+            <span aria-hidden="true">&times;</span>
+        </button>
+
+        <div class="wa-choice-icon" aria-hidden="true">
+            <i class="fa fa-whatsapp"></i>
+        </div>
+
+        <h3 id="waChoiceModalTitle" class="wa-choice-title">{% t whatsapp.modal.title %}</h3>
+        <p id="waChoiceModalDesc" class="wa-choice-subtitle">{% t whatsapp.modal.subtitle %}</p>
+
+        <div class="wa-choice-actions">
+            <a href="{% t whatsapp.url %}" target="_blank" rel="noopener noreferrer" class="wa-choice-btn wa-choice-btn-primary" data-wa-modal-close>
+                <i class="fa fa-whatsapp" aria-hidden="true"></i>
+                <span>{% t whatsapp.modal.primary_cta %}</span>
+            </a>
+            <p class="wa-choice-helper">{% t whatsapp.modal.primary_helper %}</p>
+
+            <a href="https://zigna.app/login" class="wa-choice-btn wa-choice-btn-secondary" data-wa-modal-close>
+                <span>{% t whatsapp.modal.secondary_cta %}</span>
+                <i class="fa fa-angle-right" aria-hidden="true"></i>
+            </a>
+        </div>
+
+        <button type="button" class="wa-choice-cancel" data-wa-modal-close>{% t whatsapp.modal.close %}</button>
+    </div>
+</div>

@@ -1,6 +1,6 @@
 # SEO
 seo:
-  home_title: "Seu escudo no mercado. Sua disciplina automatizada."
+  home_title: "Setups testados em carteira e alertas para operar com disciplina."
 
 # General
 nav:
@@ -15,60 +15,53 @@ nav:
 
 # Hero Section
 hero:
-  title: "Seu escudo no mercado."
-  highlight: "Sua disciplina automatizada."
-  subtitle: "Chega de palpites. Comece a vencer. Do primeiro trade ao milésimo, Zigna entrega a inteligência em tempo real que você precisa para operar com estratégia."
-  get_started: "Comece Grátis"
+  title: "Setups testados em carteira e alertas"
+  highlight: "para operar com disciplina."
+  subtitle: "Pare de adivinhar. Comece a ganhar. Valide setups em histórico simulado de carteira; a Zigna oferece a inteligência em tempo real de que você precisa para operar de forma mais inteligente—nunca mais difícil."
+  get_started: "Teste por 3 Dias"
   sign_in: "Entrar"
   already_account: "Já tem uma conta?"
-  alt_tutor: "Tutor de Trading com IA"
+  alt_tutor: "Setups testados em carteira e termômetro de risco da Zigna"
 
 # Features Section
 features:
-  title: "Por que escolher Zigna.app?"
-  subtitle: "Sua plataforma completa de educação e monitoramento de trading impulsionada por IA"
+  title: "Três Pilares para Operar com Escudo"
+  subtitle: "Prova antes de se expor, calma sob pressão e proteção constante."
+  strategy:
+    title: "Estratégia e Backtesting"
+    text: "Valide setups em históricos simulados e mercados multi-ativos—convicção por evidência, não hype."
   discipline:
-    title: "🧠 Opere com a disciplina que falta ao cérebro humano."
-    text: "Pare de ser vítima dos seus próprios impulsos e comece a executar com precisão digital."
-  signal:
-    title: "📡 Silencie o Ruído. Enxergue o Sinal."
-    text: "Pense como um Gestor de Portfólio. Zigna filtra o caos dos dados de varejo através de uma lente macro profissional, te dando a clareza para agir enquanto os outros entram em pânico."
-  execution:
-    title: "⚙️ Execução não é Sorte. É Método."
-    text: "Vencer é um processo; a maestria é o resultado. A Zigna reprograma seus hábitos, transformando palpites incertos em um fluxo de trabalho profissional e repetível."
-  intelligence:
-    title: "📊 Inteligência de Mercado em Tempo Real"
-    text: "Fique à frente com dados de mercado ao vivo, indicadores técnicos e insights impulsionados por IA. Acompanhe vários portfólios, defina alarmes de preço e receba notificações instantâneas quando surgirem oportunidades."
-  alerts:
-    title: "🔔 Alertas e Notificações Inteligentes"
-    text: "Nunca perca uma oportunidade de trading. Defina alertas de preço personalizados, receba notificações de notícias que movimentam o mercado e receba insights gerados por IA adaptados ao seu portfólio."
-  multiasset:
-    title: "👥 Suporte Multi-Ativos"
-    text: "Opere ações, criptomoedas, forex, commodities e muito mais — tudo em uma plataforma unificada. Seu tutor de IA se adapta a cada classe de ativo com conhecimento especializado."
+    title: "Disciplina e Consistência"
+    text: "Una entradas com planos estruturados, check-ins e alertas na Web, celular e WhatsApp."
+  risk:
+    title: "Gestão de Risco"
+    text: "Confira o Termômetro de Risco e zonas de escudo cedo—nunca corra atrás do movimento."
 
 # How It Works
 how:
-  title: "Como Funciona o Zigna"
-  subtitle: "Comece sua jornada no trading em três passos simples"
+  title: "Como Funciona a Zigna"
+  subtitle: "Construa uma rotina disciplinada de trading em três passos simples"
   step1:
     title: "Defina suas Regras de Risco"
-    text: "Configure seu perfil e limites de risco. A IA calibra as análises segundo seus objetivos."
+    text: "Configure seu perfil e seus limites de risco. A Zigna calibra sua análise às suas regras pessoais."
   step2:
-    title: "Ative seu Escudo IA"
-    text: "Vincule seus ativos e ative Max. Seu tutor monitora suportes, resistências e divergências 24/7."
+    title: "Revise Setups Testados"
+    text: "Inspecione setups testados em carteira, contexto histórico e métricas simuladas de risco antes de comprometer capital."
   step3:
-    title: "Proteja seu Capital"
-    text: "Opere com disciplina apoiado em análise quantitativa, reduzindo o viés emocional e blindando seu capital."
+    title: "Acompanhe e Refine"
+    text: "Revise sua sequência de check-ins e consistência de decisões—recompensando disciplina em vez de volume."
 
 # Pricing
 pricing:
   title: "Planos de Investimento"
-  subtitle: "Escolha o nível certo de inteligência de IA para sua jornada no trading"
+  subtitle: "Escolha o nível certo de inteligência para melhorar seu trading"
   best_value: "MELHOR ESCOLHA"
   billing_monthly: "Mensal"
   billing_annual: "Anual"
   billing_toggle_aria: "Alternar ciclo de faturamento mensal ou anual"
-  guaranteed_gain_badge: "Ganho garantido: -20%"
+  guaranteed_gain_badge: "Economize 20%"
+  pro_micro_proof: "5× mais alertas com escudo e 10 portfólios ativos para validação diária"
+  simulation_note: "As taxas de acerto de setups e janelas de retorno exibidas na Zigna baseiam-se em acompanhamento histórico simulado em carteira para validação—nunca são retornos garantidos."
   starter:
     name: "Starter Predictor"
     price: "$19"
@@ -108,10 +101,10 @@ pricing:
 
 # CTA
 cta:
-  title: "Pronto para Transformar seu Trading?"
-  text: "Junte-se a milhares de traders que estão aprendendo de forma mais inteligente e operando melhor com a plataforma de IA Zigna.app"
-  btn: "Inicie seu Teste Grátis"
-  note: "Não é necessário cartão de crédito • Teste gratuito de 30 dias • Cancele a qualquer momento"
+  title: "Comece seu teste de 3 dias com escudo"
+  text: "Construa disciplina diária com setups testados em carteira, checagens no Termômetro de Risco e alertas instantâneos na Web e no WhatsApp."
+  btn: "Iniciar Teste de 3 Dias"
+  note: "Não é necessário cartão de crédito • Teste gratuito de 3 dias • Cancele quando quiser"
 
 # Contact
 contact:
@@ -139,7 +132,7 @@ social:
 
 # Footer
 footer:
-  text: "Seu escudo no mercado. Sua disciplina automatizada. Capacitando traders com orientação personalizada de IA e inteligência de mercado em tempo real."
+  text: "Setups testados em carteira e alertas para operar com disciplina. Impulsionando traders disciplinados com validação simulada e alertas de risco em tempo real."
   copyright: "Todos os direitos reservados."
   menu: "Menu"
   app: "App"
@@ -150,20 +143,19 @@ whatsapp:
   hero_badge: "Grátis"
   floating_tooltip: "Dúvidas? Converse com Max no WhatsApp"
   status_online: "Max está online"
-  feature_title: "Seu Tutor Financeiro no WhatsApp"
-  feature_subtitle: "Acesso omnichannel 24/7 com zero fricção ou downloads"
-  feature_desc: "Receba análises de mercado, padrões gráficos e seu resumo diário direto no seu aplicativo de mensagens favorito."
-  benefit_1_title: "Zero Fricção"
-  benefit_1_desc: "Comece a conversar imediatamente sem baixar apps ou preencher formulários longos."
-  benefit_2_title: "Inteligência em Tempo Real"
-  benefit_2_desc: "Consulte cotações, indicadores técnicos e níveis de suporte/resistência instantaneamente."
-  benefit_3_title: "Tutoria Personalizada 24/7"
-  benefit_3_desc: "Max e Aura te acompanham em cada operação com método profissional e disciplina."
+  feature_title: "Mantenha a consistência no WhatsApp"
+  feature_subtitle: "Receba análises de mercado, padrões gráficos e seu Morning Brief diretamente no seu app de mensagens favorito."
+  benefit_1_title: "Inteligência em Tempo Real"
+  benefit_1_desc: "Confira cotações, indicadores técnicos e níveis-chave de suporte e resistência na hora."
+  benefit_2_title: "Disciplina Sincronizada"
+  benefit_2_desc: "Seu termômetro de gestão de risco em alertas no WhatsApp. Fique em sintonia — sem ultrapassar limites."
+  benefit_3_title: "Morning Brief e Afternoon Pulse"
+  benefit_3_desc: "Abra e feche a sessão com contexto objetivo da sua carteira."
   scan_qr: "Escaneie para sua primeira avaliação de risco gratuita"
   scan_qr_hint: "Aponte a câmera do seu celular"
   mobile_cta_title: "Avaliação de risco gratuita instantânea"
   mobile_cta_note: "⚡ Acesso imediato • Sem necessidade de download"
-  open_chat: "Obter minha avaliação de risco grátis"
+  open_chat: "Obter avaliação de risco grátis"
   chat_preview_sender: "Max • Tutor IA no Zigna"
   chat_preview_status: "online"
   chat_preview_time: "Hoje"
@@ -180,3 +172,10 @@ whatsapp:
   chat_tag_brief: "☕ Morning Brief"
   chat_tag_alarm: "🔔 Criar Alarme"
   url: "https://wa.me/5588992730372?text=Ol%C3%A1%20Zigna%2C%20quero%20minha%20primeira%20avalia%C3%A7%C3%A3o%20de%20risco%20gratuita"
+  modal:
+    title: "Como você prefere continuar?"
+    subtitle: "Comece com uma avaliação de risco grátis no WhatsApp ou entre na sua conta."
+    primary_cta: "Iniciar avaliação de risco grátis"
+    primary_helper: "Na hora no WhatsApp • Sem cadastro"
+    secondary_cta: "Já tenho conta — Entrar"
+    close: "Cancelar"

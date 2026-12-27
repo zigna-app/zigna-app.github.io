@@ -8,7 +8,7 @@
         <p class="whatsapp-tooltip-text">{% t whatsapp.floating_tooltip %}</p>
         <span class="whatsapp-tooltip-arrow"></span>
     </div>
-    <a href="{% t whatsapp.url %}" target="_blank" rel="noopener noreferrer" class="whatsapp-floating-btn" aria-label="{% t whatsapp.floating_tooltip %}">
+    <a href="{% t whatsapp.url %}" target="_blank" rel="noopener noreferrer" class="whatsapp-floating-btn" data-wa-modal-trigger aria-label="{% t whatsapp.floating_tooltip %}" aria-haspopup="dialog" aria-controls="waChoiceModal">
         <span class="whatsapp-pulse-ring"></span>
         <i class="fa fa-whatsapp"></i>
         <span class="whatsapp-online-dot" aria-hidden="true"></span>

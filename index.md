@@ -20,8 +20,8 @@ title: Home
                 <p class="hero-subtitle">{% t hero.subtitle %}</p>
                 <div class="hero-cta-wrapper">
                     <div class="hero-cta">
-                        <a href="https://www.zigna.app/signup" class="btn-get-started">{% t hero.get_started %}</a>
-                        <a href="{% t whatsapp.url %}" target="_blank" rel="noopener noreferrer" class="btn-whatsapp-hero" aria-label="{% t whatsapp.cta_hero %}">
+                        <a href="https://zigna.app/signup" class="btn-get-started">{% t hero.get_started %}</a>
+                        <a href="{% t whatsapp.url %}" target="_blank" rel="noopener noreferrer" class="btn-whatsapp-hero" data-wa-modal-trigger aria-label="{% t whatsapp.cta_hero %}" aria-haspopup="dialog" aria-controls="waChoiceModal">
                             <i class="fa fa-whatsapp"></i>
                             <span>{% t whatsapp.cta_hero %}</span>
                             <span class="badge-free">{% t whatsapp.hero_badge %}</span>
@@ -29,7 +29,7 @@ title: Home
                     </div>
                     <div class="hero-signin-prompt">
                         <span>{% t hero.already_account %}</span>
-                        <a href="https://www.zigna.app/login" class="hero-signin-link">{% t hero.sign_in %} <i class="fa fa-angle-right"></i></a>
+                        <a href="https://zigna.app/login" class="hero-signin-link">{% t hero.sign_in %} <i class="fa fa-angle-right"></i></a>
                     </div>
                 </div>
             </div>
@@ -48,62 +48,30 @@ title: Home
                 <h2>{% t features.title %}</h2>
                 <p>{% t features.subtitle %}</p>
             </header>
-            <div class="row features-grid">
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fa fa-crosshairs"></i>
-                        </div>
-                        <h3>{% t features.discipline.title %}</h3>
-                        <p>{% t features.discipline.text %}</p>
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon">
+                        <i class="fa fa-line-chart"></i>
                     </div>
+                    <h3>{% t features.strategy.title %}</h3>
+                    <p>{% t features.strategy.text %}</p>
                 </div>
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fa fa-signal"></i>
-                        </div>
-                        <h3>{% t features.signal.title %}</h3>
-                        <p>{% t features.signal.text %}</p>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon">
+                        <i class="fa fa-refresh"></i>
                     </div>
+                    <h3>{% t features.discipline.title %}</h3>
+                    <p>{% t features.discipline.text %}</p>
                 </div>
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fa fa-cogs"></i>
-                        </div>
-                        <h3>{% t features.execution.title %}</h3>
-                        <p>{% t features.execution.text %}</p>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon">
+                        <i class="fa fa-shield"></i>
                     </div>
-                </div>
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fa fa-line-chart"></i>
-                        </div>
-                        <h3>{% t features.intelligence.title %}</h3>
-                        <p>{% t features.intelligence.text %}</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fa fa-bell"></i>
-                        </div>
-                        <h3>{% t features.alerts.title %}</h3>
-                        <p>{% t features.alerts.text %}</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fa fa-users"></i>
-                        </div>
-                        <h3>{% t features.multiasset.title %}</h3>
-                        <p>{% t features.multiasset.text %}</p>
-                    </div>
+                    <h3>{% t features.risk.title %}</h3>
+                    <p>{% t features.risk.text %}</p>
                 </div>
             </div>
+            <p class="features-simulation-note">{% t pricing.simulation_note %}</p>
         </div>
     </section><!-- End Features Section -->
 
@@ -182,8 +150,6 @@ title: Home
                 <!-- Value Proposition & QR Code Access -->
                     <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
                         <div class="whatsapp-info-panel">
-                            <p class="wa-hero-description">{% t whatsapp.feature_desc %}</p>
-
                             <div class="wa-benefits-list">
                                 <div class="wa-benefit-item">
                                     <div class="wa-benefit-icon">
@@ -314,7 +280,7 @@ title: Home
                                 <li><i class="fa fa-check"></i> {% t pricing.features.personalization %}</li>
                                 <li><i class="fa fa-check"></i> {% t pricing.features.support_email %}</li>
                             </ul>
-                            <a href="https://www.zigna.app/signup?plan=starter" class="btn-pricing" data-base-href="https://www.zigna.app/signup?plan=starter">
+                            <a href="https://zigna.app/signup?plan=starter" class="btn-pricing" data-base-href="https://zigna.app/signup?plan=starter">
                             {% t pricing.starter.btn %}</a>
                         </div>
                     </div>
@@ -330,6 +296,7 @@ title: Home
                                 <span class="price-period">{% t pricing.starter.period %}</span>
                             </div>
                             <div class="annual-billed-hint" data-annual-hint="{% t pricing.pro.annual_billed %}"></div>
+                            <p class="pricing-micro-proof">{% t pricing.pro_micro_proof %}</p>
                             <ul class="plan-features">
                                 <li><i class="fa fa-check"></i> 10 {% t pricing.features.portfolios %}</li>
                                 <li><i class="fa fa-check"></i> 50 {% t pricing.features.alarms %}</li>
@@ -338,7 +305,7 @@ title: Home
                                 <li><i class="fa fa-check"></i> {% t pricing.features.customization %}</li>
                                 <li><i class="fa fa-check"></i> {% t pricing.features.support_priority %}</li>
                             </ul>
-                            <a href="https://www.zigna.app/signup?plan=pro" class="btn-pricing primary" data-base-href="https://www.zigna.app/signup?plan=pro">{% t pricing.pro.btn %}</a>
+                            <a href="https://zigna.app/signup?plan=pro" class="btn-pricing primary" data-base-href="https://zigna.app/signup?plan=pro">{% t pricing.pro.btn %}</a>
                         </div>
                     </div>
                 </div>
@@ -360,11 +327,12 @@ title: Home
                                 <li><i class="fa fa-check"></i> {% t pricing.features.api %}</li>
                                 <li><i class="fa fa-check"></i> {% t pricing.features.support_dedicated %}</li>
                             </ul>
-                            <a href="https://www.zigna.app/signup?plan=enterprise" class="btn-pricing" data-base-href="https://www.zigna.app/signup?plan=enterprise">{% t pricing.enterprise.btn %}</a>
+                            <a href="https://zigna.app/signup?plan=enterprise" class="btn-pricing" data-base-href="https://zigna.app/signup?plan=enterprise">{% t pricing.enterprise.btn %}</a>
                         </div>
                     </div>
                 </div>
             </div>
+            <p class="pricing-simulation-note">{% t pricing.simulation_note %}</p>
         </div>
     </section><!-- End Pricing Section -->
     <!-- ======= CTA Section ======= -->
@@ -374,7 +342,7 @@ title: Home
                 <div class="col-lg-8 offset-lg-2 text-center">
                     <h2>{% t cta.title %}</h2>
                     <p>{% t cta.text %}</p>
-                    <a href="https://www.zigna.app/signup" class="btn-cta">{% t cta.btn %}</a>
+                    <a href="https://zigna.app/signup" class="btn-cta">{% t cta.btn %}</a>
                     <p class="cta-note">{% t cta.note %}</p>
                 </div>
             </div>
@@ -430,8 +398,7 @@ title: Home
             <div class="row">
                 <div class="col-lg-6 offset-lg-3">
                     <div class="form">
-                        <form class="php-email-form" name="zigna-contacto" netlify data-recaptcha-sitekey="6Ldr68YZAAAAAJ3gOn0JI3Sd-KabCsfkIQNDsluz">
-                            <input type="hidden" id="g-recaptcha-response" name="g-recaptcha-response">
+                        <form class="contact-form" name="zigna-contacto">
                             <div class="form-row">
                                 <div class="form-group col-lg-6">
                                     <input type="text" name="nombre" class="form-control" id="nombre"
@@ -456,7 +423,6 @@ title: Home
                             <div class="text-center">
                                 <button type="submit" title="{% t contact.send_title %}" class="fa-inactive">{% t contact.btn %}</button>
                             </div>
-                            <div id="recaptcha-container"></div>
                         </form>
                     </div>
                 </div>

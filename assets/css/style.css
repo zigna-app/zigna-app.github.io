@@ -115,10 +115,10 @@ a:hover {
     display: flex;
     align-items: center;
     overflow: hidden;
-    background: linear-gradient(-45deg, #081133, #020408, #000000, #091C99);
+    background: linear-gradient(-45deg, #060d28, #020408, #000000, #0b1b78);
     background-size: 400% 400%;
     animation: gradientBG 15s ease infinite;
-    padding: 120px 0 80px;
+    padding: 128px 0 88px;
 }
 
 .hero-circles .circle {
@@ -164,13 +164,13 @@ a:hover {
 .hero-title {
     font-size: 3rem;
     font-weight: 800;
-    line-height: 1.05;
-    margin-bottom: 1.5rem;
-    background: linear-gradient(to right, #fff 20%, var(--highlight) 80%);
+    line-height: 1.15;
+    margin-bottom: 1.75rem;
+    background: linear-gradient(to right, #fff 25%, var(--highlight) 85%);
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-    letter-spacing: -1px;
+    letter-spacing: -0.75px;
 }
 
 .hero-title .highlight {
@@ -184,9 +184,9 @@ a:hover {
 .hero-subtitle {
     font-size: 1.25rem;
     color: var(--text-muted);
-    max-width: 600px;
-    margin-bottom: 2.5rem;
-    line-height: 1.6;
+    max-width: 580px;
+    margin-bottom: 2.25rem;
+    line-height: 1.65;
 }
 
 .hero-cta-wrapper {
@@ -335,8 +335,8 @@ a:hover {
 }
 
 .feature-card {
-    background: var(--glass);
-    border: 1px solid var(--glass-border);
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.14);
     padding: 40px;
     border-radius: 28px;
     height: 100%;
@@ -376,6 +376,8 @@ a:hover {
 .feature-card h3 {
     font-size: 1.4rem;
     font-weight: 600;
+    line-height: 1.3;
+    min-height: 2.6em;
     margin-bottom: 15px;
     color: var(--highlight);
 }
@@ -464,8 +466,8 @@ a:hover {
     padding: 100px 0;
 }
 
-.php-email-form input,
-.php-email-form textarea {
+.contact-form input,
+.contact-form textarea {
     background: rgba(255, 255, 255, 0.05) !important;
     border: 1px solid rgba(255, 255, 255, 0.1) !important;
     color: #fff !important;
@@ -473,7 +475,7 @@ a:hover {
     padding: 12px 20px !important;
 }
 
-.php-email-form button {
+.contact-form button {
     background: var(--highlight) !important;
     border: none !important;
     color: white !important;
@@ -484,20 +486,20 @@ a:hover {
     transition: 0.3s;
 }
 
-.php-email-form button:hover {
+.contact-form button:hover {
     background: #fff !important;
     color: var(--primary) !important;
     box-shadow: 0 15px 30px rgba(255, 255, 255, 0.3);
 }
 
-.php-email-form .loading {
+.contact-form .loading {
     display: none;
     text-align: center;
     padding: 15px;
     background: rgba(255, 255, 255, 0.05);
 }
 
-.php-email-form .loading:before {
+.contact-form .loading:before {
     content: "";
     display: inline-block;
     border-radius: 50%;
@@ -519,7 +521,7 @@ a:hover {
     }
 }
 
-.php-email-form .error-message {
+.contact-form .error-message {
     display: none;
     color: #fff;
     background: #df1529;
@@ -529,7 +531,7 @@ a:hover {
     border-radius: 8px;
 }
 
-.php-email-form .sent-message,
+.contact-form .sent-message,
 .nea-form-sent {
     display: none;
     color: #fff;
@@ -686,6 +688,31 @@ a:hover {
     letter-spacing: 0.2px;
 }
 
+.pricing-micro-proof {
+    font-size: 0.9rem;
+    color: var(--highlight);
+    font-weight: 500;
+    margin: -10px 0 20px;
+    line-height: 1.4;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+
+.features-simulation-note,
+.pricing-simulation-note {
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    max-width: 720px;
+    margin: 24px auto 0;
+    line-height: 1.5;
+}
+
 .pricing-card {
     background: var(--glass);
     border: 1px solid var(--glass-border);
@@ -817,6 +844,14 @@ a:hover {
         font-size: 3rem;
     }
 
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-card h3 {
+        min-height: auto;
+    }
+
     .intro-img {
         margin-top: 40px;
     }
@@ -827,8 +862,19 @@ a:hover {
 }
 
 @media (max-width: 576px) {
+    .hero-section {
+        padding: 108px 0 64px;
+    }
+
     .hero-title {
-        font-size: 2.25rem;
+        font-size: 2.15rem;
+        line-height: 1.18;
+    }
+
+    .hero-subtitle {
+        font-size: 1.08rem;
+        line-height: 1.6;
+        margin-bottom: 1.85rem;
     }
 
     .hero-cta {
@@ -851,7 +897,7 @@ a:hover {
     .hero-cta .btn-whatsapp-hero {
         position: relative;
         padding-left: 20px;
-        padding-right: 20px;
+        padding-right: 68px;
     }
 
     .hero-cta .btn-whatsapp-hero .badge-free {
@@ -1236,6 +1282,7 @@ body.light-mode .hero-circles .circle {
 body.light-mode .feature-card,
 body.light-mode .pricing-card {
     background: #fff;
+    border: 1px solid #CBD5E1;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
 }
 
@@ -1294,12 +1341,12 @@ body.light-mode .btn-pricing.primary {
 /* Button Text Contrast Fixes */
 body.light-mode .btn-get-started,
 body.light-mode .btn-app,
-body.light-mode .php-email-form button {
+body.light-mode .contact-form button {
     color: #fff !important;
     background: var(--primary);
 }
 
-body.light-mode .php-email-form button:hover {
+body.light-mode .contact-form button:hover {
     transform: translateY(-4px) scale(1.02);
     box-shadow: 0 15px 35px rgba(37, 99, 235, 0.4);
     background: #fff;
@@ -1371,6 +1418,15 @@ body.light-mode .annual-billed-hint {
     color: #059669;
 }
 
+body.light-mode .pricing-micro-proof {
+    color: #0369a1;
+}
+
+body.light-mode .features-simulation-note,
+body.light-mode .pricing-simulation-note {
+    color: #475569;
+}
+
 body.light-mode #contact {
     background: #f1f5f9;
 }
@@ -1392,8 +1448,8 @@ body.light-mode #footer .footer-links a:hover {
     color: var(--primary) !important;
 }
 
-body.light-mode .php-email-form input,
-body.light-mode .php-email-form textarea {
+body.light-mode .contact-form input,
+body.light-mode .contact-form textarea {
     background: #fff !important;
     border: 1px solid rgba(0, 0, 0, 0.1) !important;
     color: #1a1a1a !important;
@@ -2278,16 +2334,7 @@ body.light-mode .wa-qr-label {
 
 @media (max-width: 768px) {
     .back-to-top {
-        bottom: 90px !important;
-        right: 22px !important;
-        width: 42px;
-        height: 42px;
-        line-height: 42px;
-    }
-
-    .back-to-top i {
-        font-size: 18px;
-        line-height: 42px;
+        display: none !important;
     }
 
     .whatsapp-floating-widget {
@@ -2344,4 +2391,228 @@ body.light-mode .wa-qr-label {
     .plan-price .price-original {
         font-size: 1.3rem;
     }
+}
+
+/*--------------------------------------------------------------
+# WhatsApp Entry Choice Modal
+--------------------------------------------------------------*/
+.wa-choice-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+
+.wa-choice-modal[hidden] {
+    display: none;
+}
+
+.wa-choice-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(2, 6, 23, 0.72);
+    backdrop-filter: blur(6px);
+}
+
+.wa-choice-dialog {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 440px;
+    background: #0F172A;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 24px;
+    padding: 32px 28px 24px;
+    text-align: center;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    color: var(--text-main);
+}
+
+.wa-choice-close {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--text-muted);
+    font-size: 1.4rem;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+}
+
+.wa-choice-close:hover,
+.wa-choice-close:focus-visible {
+    background: rgba(255, 255, 255, 0.16);
+    color: #fff;
+    outline: 2px solid var(--highlight);
+    outline-offset: 2px;
+}
+
+.wa-choice-icon {
+    width: 56px;
+    height: 56px;
+    margin: 0 auto 16px;
+    border-radius: 16px;
+    background: rgba(37, 211, 102, 0.14);
+    border: 1px solid rgba(37, 211, 102, 0.35);
+    color: #25D366;
+    font-size: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.wa-choice-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.wa-choice-subtitle {
+    font-size: 0.96rem;
+    line-height: 1.55;
+    color: var(--text-muted);
+    margin-bottom: 24px;
+}
+
+.wa-choice-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.wa-choice-btn {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 18px;
+    border-radius: 12px;
+    font-size: 0.98rem;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: var(--transition);
+    line-height: 1.3;
+    text-align: center;
+}
+
+.wa-choice-btn:focus-visible {
+    outline: 2px solid var(--highlight);
+    outline-offset: 2px;
+}
+
+.wa-choice-btn-primary {
+    background: #25D366;
+    color: #052e16 !important;
+    border: 1px solid #25D366;
+}
+
+.wa-choice-btn-primary:hover {
+    background: #2ee274;
+    border-color: #2ee274;
+    color: #052e16 !important;
+    transform: translateY(-1px);
+    text-decoration: none;
+}
+
+.wa-choice-helper {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    margin: -2px 0 8px;
+}
+
+.wa-choice-btn-secondary {
+    background: transparent;
+    color: var(--text-main) !important;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.wa-choice-btn-secondary:hover {
+    border-color: var(--highlight);
+    color: #fff !important;
+    background: rgba(116, 181, 252, 0.1);
+    text-decoration: none;
+}
+
+.wa-choice-cancel {
+    margin-top: 14px;
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 6px 12px;
+    border-radius: 8px;
+    transition: var(--transition);
+}
+
+.wa-choice-cancel:hover,
+.wa-choice-cancel:focus-visible {
+    color: #fff;
+    text-decoration: underline;
+    outline: none;
+}
+
+body.wa-modal-open {
+    overflow: hidden;
+}
+
+body.light-mode .wa-choice-backdrop {
+    background: rgba(15, 23, 42, 0.45);
+}
+
+body.light-mode .wa-choice-dialog {
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    color: #0F172A;
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.18);
+}
+
+body.light-mode .wa-choice-title {
+    color: #0F172A;
+}
+
+body.light-mode .wa-choice-subtitle,
+body.light-mode .wa-choice-helper,
+body.light-mode .wa-choice-cancel {
+    color: #475569;
+}
+
+body.light-mode .wa-choice-close {
+    background: #F1F5F9;
+    color: #475569;
+}
+
+body.light-mode .wa-choice-close:hover {
+    background: #E2E8F0;
+    color: #0F172A;
+}
+
+body.light-mode .wa-choice-btn-secondary {
+    color: #0F172A !important;
+    border-color: #CBD5E1;
+}
+
+body.light-mode .wa-choice-btn-secondary:hover {
+    background: #F1F5F9;
+    border-color: var(--primary);
+    color: var(--primary) !important;
+}
+
+body.light-mode .wa-choice-cancel:hover {
+    color: #0F172A;
 }
