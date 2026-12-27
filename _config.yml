@@ -9,8 +9,8 @@ description: >- # this means to ignore newlines until "baseurl:"
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://landing.zigna.app" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: ZignaApp
-color_primary: "#2a31ab;"
-color_secondary: "#2b60f6;"
+color_primary: "#2a31ab"
+color_secondary: "#2b60f6"
 google_analytics: "G-PP5MDV5HSH"
 
 # ---- Multi-Language Settings ----
@@ -27,6 +27,7 @@ exclude_from_localization:
   - "icon_192x192.png"
   - "icon_256x256.png"
   - "logo.png"
+  - "CNAME"
 parallel_localization: true
 
 # ---- Jekyll settings ----
@@ -44,6 +45,8 @@ exclude:
   - .git
   - .gitignore
   - README.md
+  - SECURITY.md
+  - slides/zigna-release.md
   - .sass-cache/
   - .jekyll-cache/
   - .bundle/

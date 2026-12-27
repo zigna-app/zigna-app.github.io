@@ -33,8 +33,17 @@ layout: default
 </style>
 
 <div class="container">
-  <h1>Sorry!</h1>
-
+  {% if site.lang == "es" %}
+  <h1>¡Lo sentimos!</h1>
   <p><strong>Página no encontrada</strong></p>
-  <p>Por favor <a href="/">ve al inicio</a> para encontrar lo que estabas buscando.</p>
+  <p>Por favor <a href="{{ site.baseurl }}/">ve al inicio</a> para encontrar lo que estabas buscando.</p>
+  {% elsif site.lang == "pt" %}
+  <h1>Desculpe!</h1>
+  <p><strong>Página não encontrada</strong></p>
+  <p>Por favor, <a href="{{ site.baseurl }}/">volte para o início</a> para encontrar o que você procura.</p>
+  {% else %}
+  <h1>Sorry!</h1>
+  <p><strong>Page not found</strong></p>
+  <p>Please <a href="{{ site.baseurl }}/">go back home</a> to find what you were looking for.</p>
+  {% endif %}
 </div>

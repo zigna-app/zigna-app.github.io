@@ -464,8 +464,8 @@ a:hover {
     padding: 100px 0;
 }
 
-.php-email-form input,
-.php-email-form textarea {
+.contact-form input,
+.contact-form textarea {
     background: rgba(255, 255, 255, 0.05) !important;
     border: 1px solid rgba(255, 255, 255, 0.1) !important;
     color: #fff !important;
@@ -473,7 +473,7 @@ a:hover {
     padding: 12px 20px !important;
 }
 
-.php-email-form button {
+.contact-form button {
     background: var(--highlight) !important;
     border: none !important;
     color: white !important;
@@ -484,20 +484,20 @@ a:hover {
     transition: 0.3s;
 }
 
-.php-email-form button:hover {
+.contact-form button:hover {
     background: #fff !important;
     color: var(--primary) !important;
     box-shadow: 0 15px 30px rgba(255, 255, 255, 0.3);
 }
 
-.php-email-form .loading {
+.contact-form .loading {
     display: none;
     text-align: center;
     padding: 15px;
     background: rgba(255, 255, 255, 0.05);
 }
 
-.php-email-form .loading:before {
+.contact-form .loading:before {
     content: "";
     display: inline-block;
     border-radius: 50%;
@@ -519,7 +519,7 @@ a:hover {
     }
 }
 
-.php-email-form .error-message {
+.contact-form .error-message {
     display: none;
     color: #fff;
     background: #df1529;
@@ -529,7 +529,7 @@ a:hover {
     border-radius: 8px;
 }
 
-.php-email-form .sent-message,
+.contact-form .sent-message,
 .nea-form-sent {
     display: none;
     color: #fff;
@@ -1311,12 +1311,12 @@ body.light-mode .btn-pricing.primary {
 /* Button Text Contrast Fixes */
 body.light-mode .btn-get-started,
 body.light-mode .btn-app,
-body.light-mode .php-email-form button {
+body.light-mode .contact-form button {
     color: #fff !important;
     background: var(--primary);
 }
 
-body.light-mode .php-email-form button:hover {
+body.light-mode .contact-form button:hover {
     transform: translateY(-4px) scale(1.02);
     box-shadow: 0 15px 35px rgba(37, 99, 235, 0.4);
     background: #fff;
@@ -1417,8 +1417,8 @@ body.light-mode #footer .footer-links a:hover {
     color: var(--primary) !important;
 }
 
-body.light-mode .php-email-form input,
-body.light-mode .php-email-form textarea {
+body.light-mode .contact-form input,
+body.light-mode .contact-form textarea {
     background: #fff !important;
     border: 1px solid rgba(0, 0, 0, 0.1) !important;
     color: #1a1a1a !important;

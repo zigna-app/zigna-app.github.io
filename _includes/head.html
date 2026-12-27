@@ -12,7 +12,7 @@
 
 <meta http-equiv="Content-Type" content='text/html; charset=utf-8' />
 <meta http-equiv="Content-Security-Policy"
-  content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.google.com https://www.gstatic.com https://www.recaptcha.net https://www.googletagmanager.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; frame-src https://www.google.com https://www.gstatic.com https://www.recaptcha.net; connect-src 'self' https://docs.google.com https://api64.ipify.org https://api.ipify.org https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://stats.g.doubleclick.net; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; object-src 'none'; base-uri 'self'; upgrade-insecure-requests;">
+  content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; frame-src 'none'; connect-src 'self' https://docs.google.com https://api64.ipify.org https://api.ipify.org https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://stats.g.doubleclick.net; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; object-src 'none'; base-uri 'self'; upgrade-insecure-requests;">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
 <meta name="HandheldFriendly" content="true" />
 <meta name="description" content="{% t hero.subtitle %}">
@@ -22,7 +22,10 @@
 
 
 <!-- Facebook Open Graph -->
-<meta property="og:locale" content="{{ site.lang }}">
+{% assign og_locale = "en_US" %}
+{% if site.lang == "es" %}{% assign og_locale = "es_ES" %}{% endif %}
+{% if site.lang == "pt" %}{% assign og_locale = "pt_BR" %}{% endif %}
+<meta property="og:locale" content="{{ og_locale }}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Zigna.app - {% t seo.home_title %}">
 <meta property="og:description" content="{% t hero.subtitle %}">
@@ -40,7 +43,7 @@
 <meta name="twitter:title" content="Zigna.app - {% t seo.home_title %}">
 <meta name="twitter:description" content="{% t hero.subtitle %}">
 <meta name="twitter:image" content="https://landing.zigna.app/assets/img/og-image.jpg">
-<meta name="twitter:site" content="@zigna">
+<meta name="twitter:site" content="{{ site.twitter_username | prepend: '@' }}">
 
 <!-- styles -->
 <link href="{{ site.baseurl_root }}/assets/img/favicon.png" rel="icon">

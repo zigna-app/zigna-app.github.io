@@ -1,70 +1,73 @@
+---
 title: Zigna.app
 author:
   name: Rodrigo Augosto
   twitter: coto
-  url: <http://www.zigna.app>
+  url: https://www.zigna.app
 output: index.html
 theme: juanbrujo/cleaver-beerjs
+---
 
---
+<!-- Historical/archived presentation deck (excluded from _site/ via _config.yml). -->
+<!-- markdownlint-disable-file MD025 -->
 
 # Zigna
 
-Señales de compra venta para el mercado de valores.
+Señales de compra y venta para el mercado de valores.
 
-La Programación y colaboración al servicio del Trading.
+La programación y colaboración al servicio del Trading.
 
---
+---
 
-# Qué es el mercado de valores ?
+# ¿Qué es el mercado de valores?
 
-Bitcoin, Ethereum, Petróleo, Plata, Gas, S&P 500, Nasdaq, y muchos más.
+Bitcoin, Ethereum, Petróleo, Plata, Gas, S&P 500, Nasdaq y muchos más.
 
---
+---
 
 # Instrumentos de Inversión
 
-Las principales activos del mercado de valores:
+Los principales activos del mercado de valores:
 
-| Instrumentos              | Ejemplo                               |
-| :------------------------ | :------------------------------------ |
-| Criptomonedas             | Bitcoin, Ethereum                     |
-| Monedas del siglo XX      | EURUSD, USDCLP, USDJPY, varias otras  |
-| Acciones                  | Google, Microsft, Tesla, Latam, etc.  |
-| Índices                   | S&P500, Nasdaq, IPSA,                 |
+| Instrumentos | Ejemplo |
+| :-- | :-- |
+| Criptomonedas | Bitcoin, Ethereum |
+| Monedas del siglo XX | EURUSD, USDCLP, USDJPY, varias otras |
+| Acciones | Google, Microsoft, Tesla, Latam, etc. |
+| Índices | S&P 500, Nasdaq, IPSA |
 
---
+---
 
 # Vehículos de Inversión
 
-Ordenados de menor a mayor riesgo.
+Ordenados de menor a mayor riesgo:
 
 - Bonos
-- Depósitos a plazos
-- Renta Fija o Variable.
+- Depósitos a plazo
+- Renta fija o variable
 - ETF
 
---
+---
 
 # Trading
 
-- El apalancamiento es el instrumento de inversión con mayores ganacias y pérdidas en corto plazo.
+- El apalancamiento es el instrumento de inversión con mayores ganancias y pérdidas en corto plazo.
 - La clave siempre será manejar el riesgo.
 
---
+---
 
-# Cómo manejar el riesgo?
+# ¿Cómo manejar el riesgo?
 
-- Uso de **Stop Loss** debe ser sagrado (es un porcentaje que estás dispuesto a perder)
-- Uso de **Take Profit** es muy recomendable (Sin capturar ganacias, el trading no sirve).
+- El uso de **Stop Loss** debe ser sagrado (es el porcentaje que estás dispuesto a perder).
+- El uso de **Take Profit** es muy recomendable (sin capturar ganancias, el trading no sirve).
 - Mover a nuestro favor el Stop Loss y Take Profit.
 - Utilizar señales que complementen tu decisión.
 - Que esas señales vengan con probabilidad de éxito.
 - Zigna te entrega información de rentabilidad y análisis técnico, junto a señales oportunas.
 
---
+---
 
 # La Programación al servicio del Trading
 
 - Programa con la API de señales tu notificación deseada.
-- Consigue acceso temprano a la API de señales
+- Consigue acceso temprano a la API de señales.
