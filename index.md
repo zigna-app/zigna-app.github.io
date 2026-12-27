@@ -48,62 +48,30 @@ title: Home
                 <h2>{% t features.title %}</h2>
                 <p>{% t features.subtitle %}</p>
             </header>
-            <div class="row features-grid">
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fa fa-line-chart"></i>
-                        </div>
-                        <h3>{% t features.signal.title %}</h3>
-                        <p>{% t features.signal.text %}</p>
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon">
+                        <i class="fa fa-line-chart"></i>
                     </div>
+                    <h3>{% t features.strategy.title %}</h3>
+                    <p>{% t features.strategy.text %}</p>
                 </div>
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fa fa-globe"></i>
-                        </div>
-                        <h3>{% t features.intelligence.title %}</h3>
-                        <p>{% t features.intelligence.text %}</p>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon">
+                        <i class="fa fa-refresh"></i>
                     </div>
+                    <h3>{% t features.discipline.title %}</h3>
+                    <p>{% t features.discipline.text %}</p>
                 </div>
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fa fa-shield"></i>
-                        </div>
-                        <h3>{% t features.discipline.title %}</h3>
-                        <p>{% t features.discipline.text %}</p>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon">
+                        <i class="fa fa-shield"></i>
                     </div>
-                </div>
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fa fa-sliders"></i>
-                        </div>
-                        <h3>{% t features.execution.title %}</h3>
-                        <p>{% t features.execution.text %}</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fa fa-bell"></i>
-                        </div>
-                        <h3>{% t features.alerts.title %}</h3>
-                        <p>{% t features.alerts.text %}</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="fa fa-whatsapp"></i>
-                        </div>
-                        <h3>{% t features.multiasset.title %}</h3>
-                        <p>{% t features.multiasset.text %}</p>
-                    </div>
+                    <h3>{% t features.risk.title %}</h3>
+                    <p>{% t features.risk.text %}</p>
                 </div>
             </div>
+            <p class="features-simulation-note">{% t pricing.simulation_note %}</p>
         </div>
     </section><!-- End Features Section -->
 

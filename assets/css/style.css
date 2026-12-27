@@ -115,10 +115,10 @@ a:hover {
     display: flex;
     align-items: center;
     overflow: hidden;
-    background: linear-gradient(-45deg, #081133, #020408, #000000, #091C99);
+    background: linear-gradient(-45deg, #060d28, #020408, #000000, #0b1b78);
     background-size: 400% 400%;
     animation: gradientBG 15s ease infinite;
-    padding: 120px 0 80px;
+    padding: 128px 0 88px;
 }
 
 .hero-circles .circle {
@@ -164,13 +164,13 @@ a:hover {
 .hero-title {
     font-size: 3rem;
     font-weight: 800;
-    line-height: 1.05;
-    margin-bottom: 1.5rem;
-    background: linear-gradient(to right, #fff 20%, var(--highlight) 80%);
+    line-height: 1.15;
+    margin-bottom: 1.75rem;
+    background: linear-gradient(to right, #fff 25%, var(--highlight) 85%);
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-    letter-spacing: -1px;
+    letter-spacing: -0.75px;
 }
 
 .hero-title .highlight {
@@ -184,9 +184,9 @@ a:hover {
 .hero-subtitle {
     font-size: 1.25rem;
     color: var(--text-muted);
-    max-width: 600px;
-    margin-bottom: 2.5rem;
-    line-height: 1.6;
+    max-width: 580px;
+    margin-bottom: 2.25rem;
+    line-height: 1.65;
 }
 
 .hero-cta-wrapper {
@@ -335,8 +335,8 @@ a:hover {
 }
 
 .feature-card {
-    background: var(--glass);
-    border: 1px solid var(--glass-border);
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.14);
     padding: 40px;
     border-radius: 28px;
     height: 100%;
@@ -376,6 +376,8 @@ a:hover {
 .feature-card h3 {
     font-size: 1.4rem;
     font-weight: 600;
+    line-height: 1.3;
+    min-height: 2.6em;
     margin-bottom: 15px;
     color: var(--highlight);
 }
@@ -694,10 +696,18 @@ a:hover {
     line-height: 1.4;
 }
 
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+
+.features-simulation-note,
 .pricing-simulation-note {
     text-align: center;
     font-size: 0.85rem;
-    color: var(--text-dim);
+    color: var(--text-muted);
     max-width: 720px;
     margin: 24px auto 0;
     line-height: 1.5;
@@ -834,6 +844,14 @@ a:hover {
         font-size: 3rem;
     }
 
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-card h3 {
+        min-height: auto;
+    }
+
     .intro-img {
         margin-top: 40px;
     }
@@ -844,8 +862,19 @@ a:hover {
 }
 
 @media (max-width: 576px) {
+    .hero-section {
+        padding: 108px 0 64px;
+    }
+
     .hero-title {
-        font-size: 2.25rem;
+        font-size: 2.15rem;
+        line-height: 1.18;
+    }
+
+    .hero-subtitle {
+        font-size: 1.08rem;
+        line-height: 1.6;
+        margin-bottom: 1.85rem;
     }
 
     .hero-cta {
@@ -868,7 +897,7 @@ a:hover {
     .hero-cta .btn-whatsapp-hero {
         position: relative;
         padding-left: 20px;
-        padding-right: 20px;
+        padding-right: 68px;
     }
 
     .hero-cta .btn-whatsapp-hero .badge-free {
@@ -1253,6 +1282,7 @@ body.light-mode .hero-circles .circle {
 body.light-mode .feature-card,
 body.light-mode .pricing-card {
     background: #fff;
+    border: 1px solid #CBD5E1;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
 }
 
@@ -1392,6 +1422,7 @@ body.light-mode .pricing-micro-proof {
     color: #0369a1;
 }
 
+body.light-mode .features-simulation-note,
 body.light-mode .pricing-simulation-note {
     color: #475569;
 }

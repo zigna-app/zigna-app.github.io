@@ -1,6 +1,6 @@
 # SEO
 seo:
-  home_title: "Sinais testados em carteira e alertas para operar com escudo."
+  home_title: "Setups testados em carteira e alertas para operar com disciplina."
 
 # General
 nav:
@@ -15,36 +15,27 @@ nav:
 
 # Hero Section
 hero:
-  title: "Sinais testados em carteira e alertas"
-  highlight: "para operar com escudo."
-  subtitle: "Valide ideias em histórico simulado de carteira, ative alertas oportunos e confira o termômetro de risco antes de comprometer capital."
+  title: "Setups testados em carteira e alertas"
+  highlight: "para operar com disciplina."
+  subtitle: "Pare de adivinhar. Comece a ganhar. Valide setups em histórico simulado de carteira; a Zigna oferece a inteligência em tempo real de que você precisa para operar de forma mais inteligente—nunca mais difícil."
   get_started: "Teste por 3 Dias"
   sign_in: "Entrar"
   already_account: "Já tem uma conta?"
-  alt_tutor: "Sinais testados em carteira e termômetro de risco da Zigna"
+  alt_tutor: "Setups testados em carteira e termômetro de risco da Zigna"
 
 # Features Section
 features:
   title: "Três Pilares para Operar com Escudo"
-  subtitle: "Validação verificável, fricção positiva de risco e continuidade diária"
-  signal:
-    title: "📊 Sinais Testados em Carteira"
-    text: "Consulte taxas históricas de acerto, janelas de retorno e contexto simulado em cada setup—sem promessas de retorno."
-  intelligence:
-    title: "🌐 Validação Multi-Ativos"
-    text: "Avalie ações, criptomoedas, forex e commodities em um único painel antes de arriscar capital real."
+  subtitle: "Prova antes de se expor, calma sob pressão e proteção constante."
+  strategy:
+    title: "Estratégia e Backtesting"
+    text: "Valide setups em históricos simulados e mercados multi-ativos—convicção por evidência, não hype."
   discipline:
-    title: "🛡️ Escudos e Zonas de Risco"
-    text: "Confira o Termômetro de Risco antes de entrar. A fricção positiva ajuda a dimensionar posições e evitar impulsos."
-  execution:
-    title: "🎯 Planos Estruturados"
-    text: "Cada setup combina Entrada, Stop-Loss e Take-Profit para executar sob um plano claro e repetível."
-  alerts:
-    title: "🔔 Alertas Instantâneos com Escudo"
-    text: "Receba avisos quando o preço atingir suporte, resistência ou limite de risco—sem correr atrás do movimento."
-  multiasset:
-    title: "📲 Disciplina Multicanal"
-    text: "Mantenha check-ins, alertas de escudo e contexto de carteira sincronizados entre Web, PWA e WhatsApp."
+    title: "Disciplina e Consistência"
+    text: "Una entradas com planos estruturados, check-ins e alertas na Web, celular e WhatsApp."
+  risk:
+    title: "Gestão de Risco"
+    text: "Confira o Termômetro de Risco e zonas de escudo cedo—nunca corra atrás do movimento."
 
 # How It Works
 how:
@@ -70,7 +61,7 @@ pricing:
   billing_toggle_aria: "Alternar ciclo de faturamento mensal ou anual"
   guaranteed_gain_badge: "Economize 20%"
   pro_micro_proof: "5× mais alertas com escudo e 10 portfólios ativos para validação diária"
-  simulation_note: "As taxas de acerto e janelas de retorno exibidas na Zigna baseiam-se em acompanhamento histórico simulado em carteira para validação—nunca são retornos garantidos."
+  simulation_note: "As taxas de acerto de setups e janelas de retorno exibidas na Zigna baseiam-se em acompanhamento histórico simulado em carteira para validação—nunca são retornos garantidos."
   starter:
     name: "Starter Predictor"
     price: "$19"
@@ -111,7 +102,7 @@ pricing:
 # CTA
 cta:
   title: "Comece seu teste de 3 dias com escudo"
-  text: "Construa disciplina diária com sinais testados em carteira, checagens no Termômetro de Risco e alertas instantâneos na Web e no WhatsApp."
+  text: "Construa disciplina diária com setups testados em carteira, checagens no Termômetro de Risco e alertas instantâneos na Web e no WhatsApp."
   btn: "Iniciar Teste de 3 Dias"
   note: "Não é necessário cartão de crédito • Teste gratuito de 3 dias • Cancele quando quiser"
 
@@ -141,7 +132,7 @@ social:
 
 # Footer
 footer:
-  text: "Sinais testados em carteira e alertas para operar com escudo. Impulsionando traders disciplinados com validação simulada e alertas de risco em tempo real."
+  text: "Setups testados em carteira e alertas para operar com disciplina. Impulsionando traders disciplinados com validação simulada e alertas de risco em tempo real."
   copyright: "Todos os direitos reservados."
   menu: "Menu"
   app: "App"
@@ -153,10 +144,10 @@ whatsapp:
   floating_tooltip: "Dúvidas? Converse com Max no WhatsApp"
   status_online: "Max está online"
   feature_title: "Continuidade Diária no WhatsApp"
-  feature_subtitle: "Morning Brief, Afternoon Pulse e alertas com escudo onde você já conversa"
-  feature_desc: "Mantenha a consistência sem viver preso aos gráficos: receba seu Morning Brief, Afternoon Pulse e alertas do ativo principal direto no WhatsApp."
-  benefit_1_title: "Morning Brief e Afternoon Pulse"
-  benefit_1_desc: "Abra e feche a sessão com contexto objetivo da carteira e zonas-chave de suporte e resistência."
+  feature_subtitle: "Alertas de Setups e Morning Briefs onde você já conversa"
+  feature_desc: "Mantenha a consistência sem viver preso aos gráficos: receba alertas de setups, seu Morning Brief e o resumo do ativo principal direto no WhatsApp."
+  benefit_1_title: "Alertas de Setups e Morning Briefs"
+  benefit_1_desc: "Abra e feche a sessão com alertas de setups oportunos, contexto objetivo da carteira e zonas-chave."
   benefit_2_title: "Resumo de Ativo Principal"
   benefit_2_desc: "Cada resumo mantém seu ativo principal fixado com zonas de Entrada, Stop-Loss e limites de risco."
   benefit_3_title: "Disciplina Sincronizada"
