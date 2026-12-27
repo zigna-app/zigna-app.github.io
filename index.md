@@ -20,7 +20,7 @@ title: Home
                 <p class="hero-subtitle">{% t hero.subtitle %}</p>
                 <div class="hero-cta-wrapper">
                     <div class="hero-cta">
-                        <a href="https://www.zigna.app/signup" class="btn-get-started">{% t hero.get_started %}</a>
+                        <a href="https://zigna.app/signup" class="btn-get-started">{% t hero.get_started %}</a>
                         <a href="{% t whatsapp.url %}" target="_blank" rel="noopener noreferrer" class="btn-whatsapp-hero" aria-label="{% t whatsapp.cta_hero %}">
                             <i class="fa fa-whatsapp"></i>
                             <span>{% t whatsapp.cta_hero %}</span>
@@ -29,7 +29,7 @@ title: Home
                     </div>
                     <div class="hero-signin-prompt">
                         <span>{% t hero.already_account %}</span>
-                        <a href="https://www.zigna.app/login" class="hero-signin-link">{% t hero.sign_in %} <i class="fa fa-angle-right"></i></a>
+                        <a href="https://zigna.app/login" class="hero-signin-link">{% t hero.sign_in %} <i class="fa fa-angle-right"></i></a>
                     </div>
                 </div>
             </div>
@@ -314,7 +314,7 @@ title: Home
                                 <li><i class="fa fa-check"></i> {% t pricing.features.personalization %}</li>
                                 <li><i class="fa fa-check"></i> {% t pricing.features.support_email %}</li>
                             </ul>
-                            <a href="https://www.zigna.app/signup?plan=starter" class="btn-pricing" data-base-href="https://www.zigna.app/signup?plan=starter">
+                            <a href="https://zigna.app/signup?plan=starter" class="btn-pricing" data-base-href="https://zigna.app/signup?plan=starter">
                             {% t pricing.starter.btn %}</a>
                         </div>
                     </div>
@@ -339,7 +339,7 @@ title: Home
                                 <li><i class="fa fa-check"></i> {% t pricing.features.customization %}</li>
                                 <li><i class="fa fa-check"></i> {% t pricing.features.support_priority %}</li>
                             </ul>
-                            <a href="https://www.zigna.app/signup?plan=pro" class="btn-pricing primary" data-base-href="https://www.zigna.app/signup?plan=pro">{% t pricing.pro.btn %}</a>
+                            <a href="https://zigna.app/signup?plan=pro" class="btn-pricing primary" data-base-href="https://zigna.app/signup?plan=pro">{% t pricing.pro.btn %}</a>
                         </div>
                     </div>
                 </div>
@@ -361,7 +361,7 @@ title: Home
                                 <li><i class="fa fa-check"></i> {% t pricing.features.api %}</li>
                                 <li><i class="fa fa-check"></i> {% t pricing.features.support_dedicated %}</li>
                             </ul>
-                            <a href="https://www.zigna.app/signup?plan=enterprise" class="btn-pricing" data-base-href="https://www.zigna.app/signup?plan=enterprise">{% t pricing.enterprise.btn %}</a>
+                            <a href="https://zigna.app/signup?plan=enterprise" class="btn-pricing" data-base-href="https://zigna.app/signup?plan=enterprise">{% t pricing.enterprise.btn %}</a>
                         </div>
                     </div>
                 </div>
@@ -376,7 +376,7 @@ title: Home
                 <div class="col-lg-8 offset-lg-2 text-center">
                     <h2>{% t cta.title %}</h2>
                     <p>{% t cta.text %}</p>
-                    <a href="https://www.zigna.app/signup" class="btn-cta">{% t cta.btn %}</a>
+                    <a href="https://zigna.app/signup" class="btn-cta">{% t cta.btn %}</a>
                     <p class="cta-note">{% t cta.note %}</p>
                 </div>
             </div>
