@@ -365,7 +365,7 @@ function sendFormData() {
             body: formData
         })
             .then(function () {
-                $("#contact .form").html('<p class="nea-form-sent">' + thanks + '</p>');
+                $("#contact .form").empty().append($('<p>', { class: 'nea-form-sent', text: thanks }));
             })
             .catch(function () {
                 restoreButtonState(form);
@@ -438,6 +438,22 @@ function ValidateEmail(email) {
     document.addEventListener('keydown', function (e) {
         if (e.key === 'Escape') {
             closeModal(true);
+            return;
+        }
+        if (e.key === 'Tab') {
+            const modal = getModal();
+            if (!modal || modal.hidden) return;
+            const focusable = modal.querySelectorAll('a[href], button:not([disabled])');
+            if (!focusable.length) return;
+            const first = focusable[0];
+            const last = focusable[focusable.length - 1];
+            if (e.shiftKey && document.activeElement === first) {
+                e.preventDefault();
+                last.focus();
+            } else if (!e.shiftKey && document.activeElement === last) {
+                e.preventDefault();
+                first.focus();
+            }
         }
     });
 })();
