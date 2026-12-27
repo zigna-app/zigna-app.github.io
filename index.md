@@ -21,7 +21,7 @@ title: Home
                 <div class="hero-cta-wrapper">
                     <div class="hero-cta">
                         <a href="https://zigna.app/signup" class="btn-get-started">{% t hero.get_started %}</a>
-                        <a href="{% t whatsapp.url %}" target="_blank" rel="noopener noreferrer" class="btn-whatsapp-hero" aria-label="{% t whatsapp.cta_hero %}">
+                        <a href="{% t whatsapp.url %}" target="_blank" rel="noopener noreferrer" class="btn-whatsapp-hero" data-wa-modal-trigger aria-label="{% t whatsapp.cta_hero %}" aria-haspopup="dialog" aria-controls="waChoiceModal">
                             <i class="fa fa-whatsapp"></i>
                             <span>{% t whatsapp.cta_hero %}</span>
                             <span class="badge-free">{% t whatsapp.hero_badge %}</span>

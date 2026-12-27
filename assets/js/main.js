@@ -388,3 +388,56 @@ function ValidateEmail(email) {
 
     return false;
 }
+
+// WhatsApp Entry Choice Modal (Hero & Floating CTA only)
+(function initWhatsAppChoiceModal() {
+    let lastTrigger = null;
+
+    function getModal() {
+        return document.getElementById('waChoiceModal');
+    }
+
+    function openModal(trigger) {
+        const modal = getModal();
+        if (!modal) return;
+        lastTrigger = trigger || null;
+        modal.hidden = false;
+        document.body.classList.add('wa-modal-open');
+        const primaryAction = modal.querySelector('.wa-choice-btn-primary');
+        if (primaryAction) {
+            primaryAction.focus();
+        }
+    }
+
+    function closeModal(restoreFocus) {
+        const modal = getModal();
+        if (!modal || modal.hidden) return;
+        modal.hidden = true;
+        document.body.classList.remove('wa-modal-open');
+        if (restoreFocus && lastTrigger && typeof lastTrigger.focus === 'function') {
+            lastTrigger.focus();
+        }
+    }
+
+    document.addEventListener('click', function (e) {
+        const trigger = e.target.closest('[data-wa-modal-trigger]');
+        if (trigger) {
+            e.preventDefault();
+            e.stopPropagation();
+            openModal(trigger);
+            return;
+        }
+
+        const closeEl = e.target.closest('[data-wa-modal-close]');
+        if (closeEl && closeEl.closest('#waChoiceModal')) {
+            const isLink = closeEl.tagName === 'A';
+            closeModal(!isLink);
+        }
+    });
+
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+            closeModal(true);
+        }
+    });
+})();

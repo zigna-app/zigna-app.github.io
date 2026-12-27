@@ -172,3 +172,10 @@ whatsapp:
   chat_tag_brief: "☕ Morning Brief"
   chat_tag_alarm: "🔔 Crear Alarma"
   url: "https://wa.me/5588992730372?text=Hola%20Zigna%2C%20quiero%20mi%20primera%20evaluaci%C3%B3n%20de%20riesgo%20gratuita"
+  modal:
+    title: "¿Cómo quieres continuar?"
+    subtitle: "Empieza con una evaluación de riesgo gratis en WhatsApp o inicia sesión en tu cuenta."
+    primary_cta: "Iniciar evaluación de riesgo gratis"
+    primary_helper: "Al instante en WhatsApp • Sin registro"
+    secondary_cta: "Ya tengo cuenta — Iniciar Sesión"
+    close: "Cancelar"
