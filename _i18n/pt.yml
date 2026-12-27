@@ -40,13 +40,13 @@ features:
 # How It Works
 how:
   title: "Como Funciona a Zigna"
-  subtitle: "Construa uma rotina disciplinada em três passos"
+  subtitle: "Construa uma rotina disciplinada de trading em três passos simples"
   step1:
-    title: "Revise Setups Testados"
-    text: "Valide o contexto histórico em carteira e métricas simuladas de risco antes de comprometer capital."
+    title: "Defina suas Regras de Risco"
+    text: "Configure seu perfil e seus limites de risco. A Zigna calibra sua análise às suas regras pessoais."
   step2:
-    title: "Defina Alertas com Escudo"
-    text: "Configure seus níveis de Entrada, Stop-Loss e limites no Termômetro de Risco para proteger sua operação."
+    title: "Revise Setups Testados"
+    text: "Inspecione setups testados em carteira, contexto histórico e métricas simuladas de risco antes de comprometer capital."
   step3:
     title: "Acompanhe e Refine"
     text: "Revise sua sequência de check-ins e consistência de decisões—recompensando disciplina em vez de volume."

@@ -40,15 +40,15 @@ features:
 # How It Works
 how:
   title: "Cómo Funciona Zigna"
-  subtitle: "Construye un hábito disciplinado en tres pasos"
+  subtitle: "Construye una rutina de trading disciplinada en tres simples pasos"
   step1:
-    title: "Revisa Setups Probados"
-    text: "Valida el contexto histórico en cartera y las métricas simuladas de riesgo antes de comprometer capital."
+    title: "Define tus Reglas de Riesgo"
+    text: "Configura tu perfil y tus límites de riesgo. Zigna calibra su análisis según tus reglas personales."
   step2:
-    title: "Configura Alertas con Escudo"
-    text: "Define tus niveles de Entrada, Stop-Loss y umbrales del Termómetro de Riesgo para proteger tu operativa."
+    title: "Revisa Setups Probados"
+    text: "Consulta setups probados en cartera, contexto histórico y métricas simuladas de riesgo antes de comprometer capital."
   step3:
-    title: "Registra y Refina"
+    title: "Monitorea y Refina"
     text: "Haz seguimiento de tu racha y consistencia de decisiones, premiando la disciplina sobre el volumen de órdenes."
 
 # Pricing
@@ -148,7 +148,7 @@ whatsapp:
   benefit_1_title: "Inteligencia en Tiempo Real"
   benefit_1_desc: "Consulta cotizaciones, indicadores técnicos y niveles clave de soporte y resistencia al instante."
   benefit_2_title: "Disciplina Sincronizada"
-  benefit_2_desc: "Tu termómetro de gestión de riesgo en alertas por WhatsApp. Mantente sincronizado, sin exceder límites."
+  benefit_2_desc: "Tu termómetro de gestión de riesgo en alertas por WhatsApp. Mantente actualizado, sin exceder límites."
   benefit_3_title: "Morning Brief y Afternoon Pulse"
   benefit_3_desc: "Abre y cierra la sesión con contexto conciso de tu cartera."
   scan_qr: "Escanea para tu primera evaluación de riesgo gratuita"

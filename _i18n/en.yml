@@ -40,13 +40,13 @@ features:
 # How It Works
 how:
   title: "How Zigna Works"
-  subtitle: "Build a disciplined trading routine in three simple steps"
+  subtitle: "Build disciplined trading routine in three simple steps"
   step1:
+    title: "Set Your Risk Rules"
+    text: "Configure your profile and risk boundaries. Zigna calibrates its analysis to your personal rules."
+  step2:
     title: "Review Tested Setups"
     text: "Inspect portfolio-tested setups, historical context, and simulated risk metrics before committing capital."
-  step2:
-    title: "Set Shield Alerts"
-    text: "Define your Entry, Stop-Loss, and Risk Thermometer thresholds to stay protected at key levels."
   step3:
     title: "Track & Refine"
     text: "Review your check-in streak and decision consistency—rewarding discipline rather than order volume."
