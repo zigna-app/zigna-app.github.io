@@ -150,8 +150,6 @@ title: Home
                 <!-- Value Proposition & QR Code Access -->
                     <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
                         <div class="whatsapp-info-panel">
-                            <p class="wa-hero-description">{% t whatsapp.feature_desc %}</p>
-
                             <div class="wa-benefits-list">
                                 <div class="wa-benefit-item">
                                     <div class="wa-benefit-icon">
