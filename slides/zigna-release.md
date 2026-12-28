@@ -30,7 +30,7 @@ Bitcoin, Ethereum, Petróleo, Plata, Gas, S&P 500, Nasdaq y muchos más.
 Los principales activos del mercado de valores:
 
 | Instrumentos | Ejemplo |
-| :-- | :-- |
+| :--- | :--- |
 | Criptomonedas | Bitcoin, Ethereum |
 | Monedas del siglo XX | EURUSD, USDCLP, USDJPY, varias otras |
 | Acciones | Google, Microsoft, Tesla, Latam, etc. |
